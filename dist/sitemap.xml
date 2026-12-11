@@ -5,7 +5,6 @@
   <url><loc>https://nearestkickoff.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://nearestkickoff.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://nearestkickoff.com/disclosure.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://nearestkickoff.com/city/leicester/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/corum/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/wisla/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/lustenau/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -55,6 +54,7 @@
   <url><loc>https://nearestkickoff.com/city/stevenage/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/chesterfield/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/liverpool/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/koprivnica/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/pau/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/paris/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/kizilcasehir/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -116,7 +116,6 @@
   <url><loc>https://nearestkickoff.com/city/hradec-kralove/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/herisau/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/zurich/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/koprivnica/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/lourosa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/la-louviere/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/livadeia/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -448,6 +447,7 @@
   <url><loc>https://nearestkickoff.com/city/aston/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/everton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/tottenham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/leicester/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/perth/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/leuven/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/newcastle/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -505,7 +505,6 @@
   <url><loc>https://nearestkickoff.com/city/viborg/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/arhus/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/randers/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/league/league-one/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/super-lig/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/ekstraklasa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/austrian-bundesliga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -516,7 +515,9 @@
   <url><loc>https://nearestkickoff.com/league/3-liga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/2-bundesliga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/liga-portugal-2/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/league-one/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/league-two/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/hnl/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/nb-i/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/premier-league/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/chance-liga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -525,7 +526,6 @@
   <url><loc>https://nearestkickoff.com/league/super-league/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/eredivisie/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/swiss-super-league/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/league/hnl/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/bundesliga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/ligue-1/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/serie-d-girone-e/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
