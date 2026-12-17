@@ -5,7 +5,7 @@
   <url><loc>https://nearestkickoff.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://nearestkickoff.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://nearestkickoff.com/disclosure.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://nearestkickoff.com/city/bialystok/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/kongsvinger/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/crewe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/wisla/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/istanbul/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -22,6 +22,7 @@
   <url><loc>https://nearestkickoff.com/city/dordrecht/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/baardwijk/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/eindhoven/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/coimbra/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/antwerp/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/hoffenheim/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/duisburg/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -42,7 +43,6 @@
   <url><loc>https://nearestkickoff.com/city/bochum/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/karlsruhe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/cottbus/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/coimbra/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/konya/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/bristol/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/london/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -474,6 +474,7 @@
   <url><loc>https://nearestkickoff.com/city/rakow/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/lodz/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/poznan/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/bialystok/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/zlin/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/hradec-kralove/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/kosmonosy/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -497,18 +498,19 @@
   <url><loc>https://nearestkickoff.com/city/viborg/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/arhus/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/randers/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/league/ekstraklasa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/eliteserien/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/league-two/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/ekstraklasa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/super-lig/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/hnl/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/league-one/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/championship/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/eredivisie/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/eerste-divisie/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/liga-portugal-2/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/belgian-pro-league/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/3-liga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/2-bundesliga/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/league/liga-portugal-2/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/nb-i/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/premier-league/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/scottish-premiership/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
