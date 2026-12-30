@@ -5,47 +5,9 @@
   <url><loc>https://nearestkickoff.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://nearestkickoff.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://nearestkickoff.com/disclosure.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://nearestkickoff.com/city/wrexham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/penafiel/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/kingston-upon-hull/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/tottenham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/birmingham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/derby/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/swansea/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/watford/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/norwich/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/burnley/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/middlesbrough/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/bristol/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/london/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/wimbledon/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/barnsley/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/blackpool/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/bromley/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/cambridge/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/leyton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/plymouth/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/sheffield/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/stockport/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/wigan/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/high-wycombe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/accrington/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/colchester/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/crewe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/gillingham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/grimsby/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/newport/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/northampton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/stoke/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/rochdale/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/swindon/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/walsall/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/york/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/reading/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/everton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/city/southampton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/benfica/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/feira/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/london/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/coventry/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/newcastle/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/manchester/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -58,12 +20,46 @@
   <url><loc>https://nearestkickoff.com/city/aston/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/ipswich/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/lourosa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/wimbledon/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/barnsley/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/blackpool/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/bromley/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/leyton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/reading/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/sheffield/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/wigan/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/high-wycombe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/accrington/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/colchester/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/crewe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/grimsby/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/newport/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/stoke/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/rochdale/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/swindon/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/walsall/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/york/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/leeds/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/middlesbrough/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/southampton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/watford/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/burnley/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/derby/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/birmingham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/norwich/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/swansea/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/wrexham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/bristol/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/hove/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/metz/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/sunderland/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/liverpool/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/nottingham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/cambridge/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/plymouth/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/stockport/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/gillingham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/northampton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/falkirk/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/motherwell/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/bournemouth/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -147,6 +143,7 @@
   <url><loc>https://nearestkickoff.com/city/sorrento/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/vizela/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/annecy/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/everton/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/montevarchi/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/coreglia-antelminelli/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/bagno-a-ripoli/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -327,6 +324,8 @@
   <url><loc>https://nearestkickoff.com/city/furth/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/osnabruck/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/nantes/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/tottenham/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/kingston-upon-hull/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/avellino/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/benevento/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/carrara/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -428,6 +427,7 @@
   <url><loc>https://nearestkickoff.com/city/barcelos/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/guimaraes/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/chaves/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/city/penafiel/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/faro/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/radom/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/wisla/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -503,12 +503,12 @@
   <url><loc>https://nearestkickoff.com/city/viborg/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/arhus/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/city/randers/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/league/championship/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/liga-portugal-2/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/premier-league/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/scottish-premiership/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/league-one/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/league-two/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nearestkickoff.com/league/scottish-premiership/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nearestkickoff.com/league/championship/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/ligue-2/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/ligue-1/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://nearestkickoff.com/league/serie-c-girone-b/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
